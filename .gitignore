@@ -1,0 +1,125 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# DolphinDB related
+*.dolphindb
+*.dolphindb-wal
+*.dolphindb-shm
+
+# Logs
+*.log
+logs/
+
+# Data files
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Configuration files
+*.local
+*.local.*
+
+# Documentation
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Backup files
+*.bak
+*.backup
+
+# Compression
+*.gz
+*.bz2
+*.zip
+*.tar
+*.tgz
+
+# Secrets
+secrets.yml
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Keep but ignore contents of data directories
+data/
+*.data
+*.index
+
+# Output directories
+output/
+results/
+models/
+
+# Development tools
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
